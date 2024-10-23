@@ -1,0 +1,26 @@
+As moedas medievais eram "impressas a frio", o que significa que o planchet ou o blank eram deixados esfriar antes de serem impressas. Elas eram feitas à mão, colando um planchet entre duas matrizes (a de cima chamada de matriz de trusse e a de baixo chamada de matriz de pilha) nas quais o desenho da moeda havia sido gravado e, em seguida, batendo na matriz de trusse com um martelo para imprimir o planchet com o anverso e o lado do desenho ao mesmo tempo. 
+
+A cunhagem era, na verdade, a parte mais simples do processo. Produzir os moldes tomava muito tempo, porque a ação de bater neles com um martelo inevitavelmente os danificava - para tomar a casa da moeda veneziana como exemplo, eles tinham que fazer um molde de treliça todo dia e um molde de pilha a cada dois dias, porque quando você está puncionando 20.000 moedas por dia, os moldes vão ser danificados rapidamente. Fazer os blanks também era um processo bastante complicado e tomava muito tempo: 
+
+1. derretendo e fundindo os lingotes,
+2. recozimento ou tratamento térmico dos lingotes para amolecê-los,
+3. martelando os lingotes,
+4. outro recozimento,
+5. cortando os lingotes em pedaços,
+6. recozimento dos espaços em branco,
+7. martelando os espaços em branco mais finos,
+8. outro recozimento,
+9. outra martelada nos espaços em branco,
+10. outro recozimento,
+11. outra martelada nos espaços em branco,
+12. rolando e
+13. martelando as bordas para tornar os espaços em branco mais arredondados,
+14. outro recozimento,
+15. branqueamento para limpar os espaços em branco
+16. e então finalmente cunhagem.
+
+Em termos de quantas vezes as moedas eram feitas e por quê... parte disso tinha a ver com o costume: novas moedas seriam cunhadas para celebrar a coroação de um novo monarca, a fim de espalhar a palavra sobre quem era o novo monarca, novas moedas também seriam cunhadas para celebrar grandes vitórias militares ou casamentos ou o nascimento de crianças reais, ou certos feriados religiosos. Mas uma boa parte disso tinha a ver com oferta e demanda: ou seja, quando o monarca precisa de dinheiro para comprar coisas ou quando vários vendedores trazem dinheiro real e solicitam pagamento em dinheiro ou quando os pagadores reais precisam fazer a folha de pagamento para o exército ou a marinha, etc. 
+
+Falando em oferta e demanda, um dos problemas de longo prazo com a moeda metálica é que, com o tempo, elas têm um viés deflacionário - conforme as pessoas acumulam moedas, o dinheiro sai do sistema e os preços começam a cair de maneiras que se tornam muito perigosas para as margens de lucro e, portanto, para a viabilidade econômica. Portanto, você tem que cunhar moedas apenas para garantir que haja moedas suficientes circulando para que as transações econômicas ocorram e para que a economia cresça. E os problemas não param por aí: como as moedas metálicas são facilmente falsificadas por corte, suor ou revestimento , as casas da moeda estavam constantemente lutando contra a Lei de Gresham , que é uma das razões pelas quais as punições medievais para falsificação e falsificação eram tão lendariamente brutais. 
+
+No final das contas, tudo se resumia a quão bem as coisas estavam indo para o estado. Lembre-se, as moedas são feitas de metais preciosos , o que significa que você precisa da matéria-prima em mãos para cunhar. Quando as coisas estão indo bem econômica e politicamente - o comércio está fluindo, a colheita é boa, as pessoas estão pagando seus impostos - o rei cunha muitas moedas porque pode e para exibir seu esplendor e majestade real. Mas quando as coisas estão indo mal - quando a colheita falha, o comércio seca, as pessoas se recusam a pagar seus impostos, exércitos estrangeiros estão destruindo o interior roubando tudo que é brilhante - primeiro você começa a adulterar sua cunhagem com metais mais básicos, depois engana o peso da cunhagem, depois para de emitir moedas por um tempo. Uma das maneiras pelas quais os historiadores do mundo antigo ou do período medieval tentam avaliar a força e a estabilidade de várias dinastias é apenas observando a frequência com que as moedas estão sendo cunhadas, como o peso e a pureza da cunhagem estão mudando.
